@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Fonts/roboto/montserrat/bebas/dancingScript-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/6860ca0aa6.js" crossorigin="anonymous" defer></script>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!--Scripts-->
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+    <script src="scripts.js" defer></script>
+
+
+
+    <title>Nail Designer</title>
+</head>
+
+<body>
+    <header>
+        <div class="box-logo">
+            💅
+            <h1>Nail Designer</h1>
+        </div>
+        <nav>
+            <ul>
+                <button data-target="home" class="nav-btn menu-show">Home</button>
+                <button data-target="servicos" class="nav-btn menu-show">Serviços</button>
+                <button data-target="galeria" class="nav-btn menu-show">Galeria</button>
+                <button data-target="contatos" class="nav-btn menu-show">Contatos</button>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container home">
+            <div class="box-home">
+                <div class="titulos">
+                    <h1>Nail Designer</h1>
+                    <h2>Suas Unhas sempre lindas!</h2>
+                </div>
+                <div class="content-inicio">
+                    <p>Um pouco mais sobre o nosso trabalho</p>
+                    <button>Agendar</button>
+                    <!--img fundo css-->
+                </div>
+
+            </div>
+            <div class="box-sobre">
+                <div class="titulos">
+                    <h2>Sobre Nós</h2>
+                    <h3>Conheça nosso trabalho</h3>
+                </div>
+                <div class="content-sobre">
+                    <div class="box-texto">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero quas enim dignissimos quod,
+                            impedit accusantium ipsam ratione laborum corporis consectetur ipsum, porro deleniti
+                            voluptate
+                            iusto obcaecati rem! Mollitia, perferendis voluptatem?</p>
+                        <button class="menu-show" data-target="galeria">Ver Galeria</button>
+
+                    </div>
+                    <figure>
+                        <img width="30px" src="img/galeria10.jpg" alt="">
+                    </figure>
+                </div>
+
+
+
+            </div>
+            <div class="box-info">
+                <div class="titulos">
+                    <h2>Informações</h2>
+                    <h3>Horários e Local de atendimento</h3>
+                </div>
+                <div class="content-local">
+                    <div class="local">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14616.97976154496!2d-46.47864585943433!3d-23.6671970383684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1776544746318!5m2!1spt-BR!2sbr"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <p>Av. Paulista, 1000, São paulo.</p>
+
+                    </div>
+                    <div class="horarios">
+                        <div class="card">
+                            <p>08:00 - 17:00</p>
+                            <p>Segunda a Sexta</p>
+                        </div>
+                        <div class="card">
+                            <p>08:00 - 20:00</p>
+                            <p>Sábado</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="btn-info">
+                    <button class="menu-show" data-target="contatos">Agendar Horário</button>
+                    <button class="menu-show" data-target="servicos">Valores</button>
+
+                </div>
+
+
+            </div>
+        </section>
+
+        <!--servicos------------------------------------------>
+        <section class="container servicos">
+            <div class="box-servicos">
+                <div class="box-cards">
+                    <div class="card-servicos">
+
+                        <div class="card-img">
+                            <img src="img/galeria10.jpg" alt="">
+                        </div>
+    
+                        <div class="card-content">
+                            <p>Esmaltação simples,com base e fixador
+                                para longa duração, suas unhas lindas por mais tempo!
+                            </p>
+    
+    
+                            <span>R$ 49,99</span>
+                            <button>Agendar</button>
+    
+                        </div>
+                    </div>
+                <div class="box-cards">
+                    <div class="card-servicos">
+
+                        <div class="card-img">
+                            <img src="img/galeria5.jpg" alt="">
+                        </div>
+                        
+                        <div class="card-content">
+                            <p>Unhas de gel 
+
+                            </p>
+                            
+                            
+                            <span>R$ 89,99</span>
+                            <button>Agendar</button>
+                            
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+
+
+
+            </div>
+
+        </section>
+        <!--galeria----------------------------------->
+        <section class="container galeria">
+            <div class="show-img">
+                <img src="img/sobre.jpg" alt="">
+                <figcaption>Selecione uma imagem abaixo</figcaption>
+            </div>
+            <div class="box-galeria">
+                <div class="card-foto">
+                    <img src="img/galeria1.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria2.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria3.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria4.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria5.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria6.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria7.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria8.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria9.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/sobre.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria11.jpg" alt="">
+                </div>
+                <div class="card-foto">
+                    <img src="img/galeria12.jpg" alt="">
+                </div>
+
+            </div>
+            <div class="content-galeria">
+                <p>Gostou de algum modelo , agende seu horário clicando no botão. </p>
+
+                <button>Agendar atendimento</button>
+            </div>
+        </section>
+        <!--contatos---------------------------------->
+        <section class="container contatos">
+            <h3>Agende seu Atendimento</h3>
+            <div class="box-contato">
+                <i class="fa-brands fa-whatsapp">
+                </i>
+                <a href="https://wa.me/551199999999" target="_blank"><button>whatsapp</button></a>
+                <i class="fa-brands fa-instagram">
+                </i>
+                <a href="https://www.instagram.com" target="_blank"><button>Acompanhe nosso trabalho</button></a>
+                <i class="fa-regular fa-envelope"></i>
+                <a href="https://www.gmail.com" target="_blank"><button>Gmail</button>
+</a>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <span>&copy; Site criado por Jonathan Balbino, direitos reservados - 2026</span>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+@media (max-width: 1300px){
+    header{
+        flex-direction: column;
+        gap: 1em;
+        justify-content: left;
+        position: none;
+    }
+    .box-sobre{
+        display: flex;
+        flex-direction: column ;
+        align-items: center;
+        justify-content: center;
+        gap: 2em;
+    }
+    .content-sobre{
+        flex-direction: column;
+        gap: 2em;
+        align-items: center;
+        justify-content: left;
+        position: none;
+    }
+    .content-sobre figure {
+        rotate: 0deg;
+    }
+    .box-info{
+        align-items: center;
+        justify-content: center;
+    }
+    .box-info iframe{
+        width: 400px;
+        height: 300px;
+    }
+    .card-servicos{
+        display: flex;
+        gap: 2em;
+    }
+    .galeria{
+        margin-top: 25% ;
+    }
+    .box-galeria{
+        padding: 1em;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        width: 100%;
+        margin-left: 15%;
+        margin-top: 10% ;
+        align-items: center;
+        justify-content: center;
+        height: 250px;
+        overflow-x: scroll;
+        scrollbar-width: thin;
+        scrollbar-color: rgb(255,0,76) white;
+    }
+    }
+  
+    
+
+@media (max-width:610px){
+    main{
+        margin: 15% 0;
+    }
+    .box-home{
+        height: 300px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 10% 0;
+    }
+    
+    .box-info iframe{
+        width: 300px;
+        height: 200px;
+    }
+    .content-sobre p{
+        width: 300px;
+    }
+    .content-sobre figure{
+        width: 310px;
+        height: 310px;
+    }
+    .content-sobre figure img{
+        width: 300px;
+        height: 300px;
+    }
+    .btn-info{
+        width: 300px;
+    }
+    .card{
+        width: 150px;
+    }
+
+    .box-servicos{
+        margin: 15% 0;
+    }
+    .card-servicos .card-img img{
+        width:200px;
+        height: 200px;
+    }
+    .card-servicos{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .card-content{
+        width: 200px;
+    }
+    .show-img{
+        width: 300px;
+        height: 400px;
+    }
+    .show-img img{
+        width: 300px;
+        height: 400px;
+    }
+    .galeria{
+        margin-top: 25% ;
+    }
+    .box-galeria{
+        padding: 1em;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        margin-left: 15%;
+        margin-top: 10% ;
+        align-items: center;
+        justify-content: center;
+       
+    }
+    .content-galeria{
+        flex-direction: column;
+        width: 300px;
+    }
+    .contatos h3{
+        font-size: 32px;
+    }
+    .contatos{
+        margin: 25% 0;
+    }
+    }    
+
+@media (max-width:350px){
+    main{
+        margin: 15% 0;
+    }
+    .box-info iframe{
+        width: 200px;
+        height: 150px;
+    }
+    .content-sobre figure{
+        width: 210px;
+        height: 210px;
+    }
+    .content-sobre figure img{
+        width: 200px;
+        height: 200px;
+    }
+}
+    
+    
+
+
+
+
+
